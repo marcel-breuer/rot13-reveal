@@ -38,6 +38,8 @@ describe("Dependabot configuration", () => {
     expect(dependabot).toContain('package-ecosystem: "github-actions"');
     expect(dependabot).toContain("multi-ecosystem-groups:");
     expect(dependabot).toContain("all-dependencies:");
+    expect(dependabot).toMatch(/multi-ecosystem-groups:\s+all-dependencies:\s+open-pull-requests-limit: 1/);
+    expect(dependabot.match(/open-pull-requests-limit:/g)).toHaveLength(1);
     expect(dependabot.match(/interval: daily/g)).toHaveLength(1);
     expect(dependabot).toContain('time: "00:00"');
     expect(dependabot).not.toContain("timezone:");
