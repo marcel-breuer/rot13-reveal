@@ -48,8 +48,8 @@
     "publish:npm": "npm publish --access public"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "jsdom": "^31.0.1",
+    "@types/node": "^26.6.12",
+    "jsdom": "^31.1.0",
     "rimraf": "^6.1.4",
     "tsup": "^9.0.0",
     "typescript": "^7.0.2",
